@@ -10,6 +10,7 @@ The second line contains the unencrypted string, _S_.
 
 The third line contains the integer encryption key, _K_, which is the number of letters to rotate. 
 
+
 ### Constraints
 
 1 ≤ _N_ ≤ 100
