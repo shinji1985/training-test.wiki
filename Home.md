@@ -13,8 +13,10 @@ The third line contains the integer encryption key, _K_, which is the number of 
 
 ### Constraints
 
-1 ≤ _N_ ≤ 100
-0 ≤ _K_ ≤ 100
+1 ≤ _N_ ≤ 100 
+
+0 ≤ _K_ ≤ 100 
+
 _S_ is a valid ASCII string and doesn't contain any spaces.
 
 ### Output Format
